@@ -2,7 +2,7 @@
 
 Introduction to Data Science Lab - Project
 
-**Group members:** Mohit Mehrani (02-134241-022), Kamal Singh (02-134241-034)
+**Group members:**  Kamal Singh (02-134241-034),Mohit Mehrani (02-134241-022)
 
 ## Overview
 A descriptive data analytics project that organizes student feedback about university facilities,
