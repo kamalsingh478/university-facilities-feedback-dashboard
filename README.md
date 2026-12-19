@@ -10,7 +10,7 @@ calculates facility-wise average ratings and satisfaction percentages, and prese
 interactive Streamlit dashboard.
 
 ## Live dashboard
-Add your Streamlit link here after deployment: `https://your-app-name.streamlit.app`
+https://university-facilities-feedback-dashboard-fevfpwkmd7fwcq459mcuv.streamlit.app/
 
 ## Data
 - Ratings use a five-point scale (1 = Very Dissatisfied, 5 = Very Satisfied).
